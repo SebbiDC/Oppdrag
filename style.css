@@ -1,0 +1,333 @@
+.navbar {
+
+
+    font-family:
+        Calibri,
+        'Trebuchet MS',
+        sans-serif;
+    font-size: 200%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #94BEE6;
+    align-items: center;
+}
+
+/*Her er min navigason. Jeg starter med å redusere blidestørrelsen så bildene jeg har i navbaren passer bra.
+ Etter det har jeg skrittype og størrelse. Så skrur jeg på flexbox og bruker det til å lage gjevne mellomrom mellom bildene og teksten. jeg forandrer også bakgrunnsfargen til */
+
+.navbar img {
+    width: 110px
+}
+
+/*Størrelsen på bildene i hver side av navbar.*/
+
+
+
+a {
+    color: black;
+}
+
+/*Her forandrer jeeg fagen på alle lenker fra blå til svart*/
+
+
+
+body {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+}
+
+/*Dette var for å fjerne et mellomrom mellom navbar og toppen av skjermen og brøkteksten til alt som ikke er overskrift*/
+
+
+
+
+.footer {
+    background-color: #94BEE6;
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+    margin-bottom: 0px;
+    margin-top: 50px;
+}
+
+/*Dette er den blå stripen helt nederst på hver side. Margin er for å fjerne potensielle mellomromm mellom bunn av skjermen og den blå stripen. Gap er for mellomrom mellom alle tekstene.*/
+
+
+
+a:hover {
+    background-color: #706ef1;
+    font-size: larger;
+    border-radius: 10px;
+}
+
+
+
+/*Hover koden gjør at hvis du holder muspekeren over lenker, så vil lenkene bli større og få en ny bakgrunnsfarge. den gir også avrundete hjørner til bakgrunsfargen.*/
+
+
+@media only screen and (max-width: 800px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .table {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .table_2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-evenly;
+        gap: 0px
+    }
+
+    .overskrift {
+        display: flex;
+        align-items: center;
+    }
+
+}
+
+/* Denne media koden gjør att nettisidene forandrer formatet sitt til å betre passe telefoner, den vet om du er på mobil basert på hvor stor skjermen din er.*/
+
+/*Koden over er for alle sider av nettstedet vårt.*/
+
+
+
+
+
+
+/*koden under er for "Nyttig for spillere" siden*/
+
+
+.table {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* dette separerer oppe tabellene fra nedetablellene, så alle 3 tabellene ikke er på samme horisontale linje.*/
+
+.tabell_1 {
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    padding-bottom: 80px;
+    font-size: 150%;
+}
+
+/*Plasering av tabellene i forhold til hverandre og størrele på tekten i tebellene*/
+
+.tabell_2 {
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    padding-bottom: 80px;
+    font-size: 150%;
+}
+
+/*Plasering av tabellene i forhold til hverandre og størrele på tekten i tebellene*/
+
+.table_2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* dette separerer oppe tabellene fra nedetablellene, så alle 3 tabellene ikke er på samme horisontale linje.*/
+
+.tabell_3 {
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    padding-bottom: 80px;
+    font-size: 150%;
+    
+}
+
+/*Plasering av tabellene i forhold til hverandre og størrele på tekten i tebellene*/
+
+
+
+.links {
+    display: flex;
+    flex-flow: column;
+    justify-content: space-around;
+    padding-bottom: 80px;
+    font-size: 150%;
+}
+/*Plasering av lenkene i forhold til tabellene så det ser ryddig ut, det er også størrele skriften i lenkene*/
+
+
+.links a{
+    background-color: #94BEE6;
+    border-radius: 10px;
+    
+}
+/*Fargene rund lenkene*/
+
+
+.links a:hover{
+    background-color: #706ef1;
+}
+
+/*Fargene rund lenkene forandrer farger når du holder musepekeren over.*/
+
+
+table {
+    border-spacing: 0 10px;
+    border-collapse: collapse;
+
+}
+
+/*her lager jeg mellomrom mellom elementene i tabellene, så kolapser jeg mellomrommet på en sån måte at det fortsatt er mellomrom der som jeg kan lage farge på. 
+Uten kolaps koden ville det vert hull i bakgrunns fargen mellom elementene i tabellene*/
+
+tr:nth-child(even) {
+    background-color: #706ef1;
+}
+
+/*Denne fargen skal bli plaset i bakgrunnen av tabell linje 2 og 4. (Alle partall)*/
+
+tr {
+   
+    background-color: #94BEE6;
+}
+
+/*Denne fargen skal bli puttet på alle linjer, men blir erstated på linje 2 og 4 av koden over.*/
+
+th {
+    background-color: #94BEE6;
+}
+
+/*Denne fargen skal være på den øverste linja i tabellen.*/
+
+td {
+
+    padding: 10px;
+}
+
+
+/*Her gjør jeg at cellene som lager opp tabellen blir større så ser betre ut og all teksten ikke er intil hverande.*/
+
+
+    
+
+
+/* her gjør jeg at lenkene til andre nettsider som er nederst på siden er stablet på hverandre */
+
+/*Kode over er for "Nyttig for spillere" siden.*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.overskrift {
+    font-family: Century Gothic;
+    font-size: 180%;
+    display: flex;
+    justify-content: center;
+    gap: 450px;
+}
+
+/*all tekst jeg gir overskrift klassen vil få denne fonten, størreksen og bli plaser i midten av skjermen. hvis det er flere overskriter i samme div så vil de få et mellomrom mellom hverandre,
+det mellomrommet vil være 450 pixler vid.*/
+
+
+
+.innhold {
+    margin: 0 auto;
+    padding-top: 60px;
+    font-size: 140%;
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+    padding-bottom: 70px;
+    border: solid #94BEE6;
+    width: 50%;
+    border-radius: 50px;
+    background-color: #94BEE6;
+
+}
+
+/*dette er koden jeg brukte for å stable teksten på siden "Om laget vårt"*/
+
+.Vil_du_vere_med {
+    margin: 0 auto;
+    padding-top: 60px;
+    font-size: 140%;
+    display: flex;
+    align-items: center;
+    flex-flow: column;
+    padding-bottom: 70px;
+    width: 50%;
+    border-radius: 50px;
+    background-color: #94BEE6;
+}
+
+/*Her gjør jeg at tekstboksene havner i midten av skjermen. Jeg lager mellomromm mellom boksene og overskrifter. Jeg bestemmer størrlesen av teksten. jeg bestemmer at boksene skal bi stilt opp i en kolonne. fargen på boksen og hvor stor boksen skal være.*/
+
+.skrift{
+    padding: 50px;
+}
+/*denne gjør at teksten i den størtse firkanten på side "Om laget vårt" ikke er klin intill kantene av firkanten*/
+
+
+
+
+
+
+.erik{
+    display: flex;
+    align-items: center;
+    font-family: Calibri, 'Trebuchet MS', sans-serif;
+    flex-flow: column;
+   
+}
+
+.erik_overskrift{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    /* her er begge overskriftene for Hjem siden. Jeg velger her hvor i skjermen overskriftene skal være */
+}
+
+
+
+
+.bildus {
+    display: flex;
+    justify-content: space-evenly;
+    /* sprer bildene gjevnt rundt i siden */
+    img{
+        width: 200px;
+        height: auto;
+    /* her fikses bilde størrelsene med høyde og bredde */}
+ 
+   
+}
+ 
+.bildus img{
+    width: 200px;
+    height: auto;
+    /* her fikses bilde størrelsene med høyde og bredde */
+}
+ 
+.bildeskrift {
+    display: flex;
+    justify-content: space-around
+    /* putter skriften som beskriver bildene under riktig bilde  */
+}
